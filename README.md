@@ -46,4 +46,4 @@ The two heads supply the candidate known class and the acceptance score, respect
 
 ## Distribution
 
-This package contains the SVCL implementation. Comparison implementations, pretrained weights, benchmark datasets, and experimental outputs are separate. The project license is pending author selection before public release. External assets retain their providers' terms.
+This package contains the SVCL implementation. Comparison implementations, pretrained weights, benchmark datasets, and experimental outputs are separate. 
